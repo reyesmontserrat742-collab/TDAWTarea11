@@ -1,0 +1,129 @@
+body{
+    font-family : Arial, Helvetica, sans-serif;
+    background :#f2f2f2
+    font-size : 1rem;
+} 
+a{
+    text-decoration: none;
+    color: #2a7ae2;
+}
+header {
+  background: #4aa3df;
+  color: white;
+  padding: 1.2rem 2rem;
+}
+header .logo {
+    font-size :1.2rem;
+    font-weight: bold;
+    color: white;
+}
+header nav{
+    float: right;
+}
+header nav ul li{
+    display: inline-block;
+    margin-left: 1.5rem;
+}
+header nav a{
+    color: white;
+ 
+}
+#box {
+  width: 95%;
+  margin: 2rem auto;
+  overflow: auto; 
+}
+#railLeft {
+  width: 21%;
+  float: left;
+}
+
+.alertLeft {
+  background: #f7f2e8;
+  font-size: 0.9rem;
+}
+
+.great {
+  border: 1px solid #ddd;
+}
+
+.great ul li{
+    list-style: none;
+    margin-bottom:0.8rem;
+}
+
+#recentMessageList li {
+  overflow: hidden;
+  padding: 0.4rem 0;
+}
+
+.blockIcon {
+  float: left;
+  width: 24px;
+  margin-right: 0.6rem;
+}
+
+#recentMessageList p {
+  font-size: 0.8rem;
+}
+#middle {
+  width: 54%;
+  float: left;
+  margin: 0 2%;
+}
+
+#company,
+#clientInfo {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+hr{
+    clear: both;
+    margin: 1.5rem 0;
+}
+table td img {
+  display: block;
+}
+
+td em {
+  font-size: 0.9rem;
+}
+
+.SendButton {
+  display: block;
+  width: fit-content;
+  margin-top: 1.2rem;
+}
+
+aside {
+  width: 21%;
+  float: right;
+}
+
+#chList li {
+  overflow: hidden;
+}
+
+.chNumber {
+  float: left;
+  font-size: 2rem;
+  margin-right: 0.6rem;
+}
+
+#chList p {
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+#sellList li {
+  overflow: hidden;
+}
+
+.boxBook {
+  float: left;
+  margin-right: 0.6rem;
+}
+
+.bookTitle {
+  font-size: 0.8rem;
+}
